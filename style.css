@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&family=Sriracha&display=swap');
+
+:root{
+    --fonte0: "Passion One", cursive;
+    --font1: "Sriracha", cursive;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    
+}
+
+html,body{
+    background-color: darkgray;
+    min-height: 100vh;
+}
+
+header{
+    background-color: black;
+    padding: 60px;
+
+    text-align: center;
+    font-family: var(--fonte0);
+
+}
+
+header h1{
+    color: white;
+    font-size: 10vw;
+    font-variant: small-caps;
+}
+
+header p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    font-weight: 100;
+    text-decoration: none;
+}
+
+
+
+section{
+    font-family: var(--font1);
+    padding: 10vh 0 10vh 30px;
+    font-size: 3.5vw;
+}
+
+main p{
+    width: 55%;
+    padding: 10px;
+}
+
+.fundo-normal{
+    background-color: white;
+}
+
+.fundo-imagem p{
+    color: white;
+    text-shadow: 1px 1px 0 black;
+    background-color: rgba(0, 0, 0, 0.355);
+    
+
+}
+
+#img01{
+    background-image: url('./imagens/background001.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+
+}
+
+#img02{
+    background-image: url('./imagens/background002.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+footer{
+    background-color: black;
+    padding: 10px;
+
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 100;
+    color: white;
+}
+
+
+a{
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+ color: white;
+ font-weight: 600; 
+ text-decoration: none;  
+}
+
+a:hover{
+    text-decoration: underline;
+}
